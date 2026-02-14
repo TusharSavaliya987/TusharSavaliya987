@@ -8,7 +8,7 @@
 </div>
 
 <div align="center">
-  <a href="https://tusharsavaliyaportfolio.vercel.app/" target="_blank">
+  <a href="https://tushar-savaliya-portfolio-site.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=hugo&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/tusharsavaliya" target="_blank">
