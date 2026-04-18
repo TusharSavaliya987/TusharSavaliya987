@@ -88,7 +88,6 @@ I am a results-driven Frontend Developer with 1 year of professional experience 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black" alt="JavaScript"/></a>
   <a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Redux-%23764ABC.svg?style=for-the-badge&logo=Redux&logoColor=white" alt="Redux"/></a>
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Tailwind_CSS-%2306B6D4.svg?style=for-the-badge&logo=Tailwind-CSS&logoColor=white" alt="Tailwind CSS"/></a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Vue.js-%234FC08D.svg?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js"/></a>
   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bootstrap-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/></a>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
@@ -124,25 +123,3 @@ I am a results-driven Frontend Developer with 1 year of professional experience 
 </p>
 
 ---
-
-### 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=TusharSavaliya987&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Tushar's GitHub Stats" />
-  <br/>
-  <br/>
-
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=TusharSavaliya987&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TusharSavaliya987&theme=gruvbox&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
-</p>
-
----
-
-[![](https://visitcount.itsvg.in/api?id=TusharSavaliya987&label=Profile%20Views&color=1&icon=0&pretty=true)](https://visitcount.itsvg.in)
